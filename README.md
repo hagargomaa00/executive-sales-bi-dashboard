@@ -3,10 +3,12 @@
 Interactive Business Intelligence dashboard built with **Streamlit** and **Plotly** on real retail sales data (`data/sales_data.csv`).
 
 ## 🔗 Live Demo
-* **Live App URL:** *(سيتم إضافته بعد النشر على Streamlit Community Cloud)*
+* **Live App URL:** https://executive-sales-bi-dashboard-jbz5pzzbvajsfgw5plpena.streamlit.app
 
 ## 📸 Dashboard Screenshots
-*(أضيفي هنا صور الشاشة للداشبورد بعد حفظها مثلاً في فولدر `screenshots/`)*
+![KPIs & Executive Insight](screenshots/Screenshot%202026-11-30%20190428.png)
+![Monthly Sales Trend](screenshots/Screenshot%202026-11-30%20190500.png)
+![Regional Comparison & Sunburst Drilldown](screenshots/Screenshot%202026-11-30%20190523.png)
 
 ## 💡 Key Actionable Business Recommendations
 1. **Scale High-Performing Categories & Regions:** Since **West** leads revenue (**$271,157**, **31.1%**) and **Phones** is the top sub-category (**$124,533**), prioritize inventory availability and targeted campaigns for high-demand technology/phone SKUs in 
